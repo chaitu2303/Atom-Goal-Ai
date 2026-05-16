@@ -1,0 +1,73 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "John Doe",
+      "role": "employee",
+      "department": "Sales"
+    },
+    {
+      "id": "u2",
+      "name": "Jane Smith",
+      "role": "manager",
+      "department": "Sales"
+    },
+    {
+      "id": "u3",
+      "name": "Admin User",
+      "role": "admin",
+      "department": "HR"
+    }
+  ],
+  "goals": [
+    {
+      "id": "g1",
+      "userId": "u1",
+      "title": "Increase Q3 sales revenue by 18%",
+      "description": "Grow sales revenue in the enterprise segment.",
+      "target": 18,
+      "uom": "%",
+      "weightage": 30,
+      "status": "In Progress",
+      "risk": "Low"
+    },
+    {
+      "id": "g2",
+      "userId": "u1",
+      "title": "Improve customer retention",
+      "description": "Reduce churn rate among top tier clients.",
+      "target": 95,
+      "uom": "%",
+      "weightage": 40,
+      "status": "In Progress",
+      "risk": "High"
+    },
+    {
+      "id": "g3",
+      "userId": "u1",
+      "title": "Complete advanced sales training",
+      "description": "Finish the certified enterprise sales program.",
+      "target": 100,
+      "uom": "%",
+      "weightage": 30,
+      "status": "Not Started",
+      "risk": "Medium"
+    }
+  ],
+  "checkins": [
+    {
+      "id": "c1",
+      "goalId": "g1",
+      "quarter": "Q1",
+      "achievement": 5,
+      "comments": "Slow start, but pipeline is building."
+    },
+    {
+      "id": "c2",
+      "goalId": "g1",
+      "quarter": "Q2",
+      "achievement": 12,
+      "comments": "Strong quarter, closed several big deals."
+    }
+  ]
+}
